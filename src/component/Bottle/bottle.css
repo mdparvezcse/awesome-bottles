@@ -1,0 +1,14 @@
+.card{
+    border: 2px solid salmon;
+    padding: 20px;
+    border-radius: 16px;
+    margin: 8px;
+}
+.bottle img{
+    width: 250px;
+}
+.bottle-btn{
+    width: 100px;
+    height: 50px;
+    border-radius: 10px;
+}
